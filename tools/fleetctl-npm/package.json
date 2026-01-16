@@ -16,7 +16,7 @@
   },
   "homepage": "https://fleetdm.com",
   "dependencies": {
-    "axios": "^0.28.0",
+    "axios": "^0.30.2",
     "rimraf": "3.0.2",
     "tar": "^6.1.9"
   },
